@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admissions | Aveline Junior College</title>
+  <meta name="description" content="Apply to Aveline Junior College online. High-conversion admission process, form, and eligibility criteria for Intermediate programs.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo-link"><i class="fa-solid fa-graduation-cap"></i> Aveline <span>College</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="coaching.html">Coaching</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="courses.html">Courses</a>
+    <a href="coaching.html">Coaching</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <header class="py-4 text-center" style="background-color: var(--primary-blue); color: white; padding: 4rem 0;">
+    <div class="container">
+      <h1 style="color: white;">Admissions Open 2026-27</h1>
+      <p style="color: rgba(255,255,255,0.8);">Secure your seat in Hyderabad's premier Intermediate college.</p>
+    </div>
+  </header>
+
+  <section class="section-padding">
+    <div class="container grid grid-cols-2 gap-8">
+      <div>
+        <h2>Admission Process</h2>
+        <div class="flex flex-col gap-4 mt-4">
+          <div class="card" style="padding: 1.5rem; flex-direction: row; gap: 1rem; align-items: flex-start;">
+            <div style="background: var(--primary-blue); color: white; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; flex-shrink: 0;">1</div>
+            <div>
+              <h4 style="margin-bottom: 0.5rem;">Submit Inquiry</h4>
+              <p style="font-size: 0.9rem; margin-bottom: 0;">Fill out the enrollment form correctly representing your background.</p>
+            </div>
+          </div>
+          <div class="card" style="padding: 1.5rem; flex-direction: row; gap: 1rem; align-items: flex-start;">
+            <div style="background: var(--primary-blue); color: white; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; flex-shrink: 0;">2</div>
+            <div>
+              <h4 style="margin-bottom: 0.5rem;">Counseling Call</h4>
+              <p style="font-size: 0.9rem; margin-bottom: 0;">Our academic counselor will get in contact to guide you through the courses.</p>
+            </div>
+          </div>
+          <div class="card" style="padding: 1.5rem; flex-direction: row; gap: 1rem; align-items: flex-start;">
+            <div style="background: var(--primary-blue); color: white; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; flex-shrink: 0;">3</div>
+            <div>
+              <h4 style="margin-bottom: 0.5rem;">Document Verification & Fee</h4>
+              <p style="font-size: 0.9rem; margin-bottom: 0;">Submit 10th marksheet and confirm the admission by paying the first term fee.</p>
+            </div>
+          </div>
+        </div>
+
+        <h2 class="mt-8">Eligibility</h2>
+        <ul class="flex flex-col gap-2 mt-4" style="color: var(--text-muted)">
+          <li><i class="fa-solid fa-circle-check" style="color: var(--accent-orange);"></i> Completed 10th Standard or Equivalent</li>
+          <li><i class="fa-solid fa-circle-check" style="color: var(--accent-orange);"></i> Clear Pass Certificate from recognized Board</li>
+        </ul>
+      </div>
+
+      <div class="card" style="background: white; border-top: 6px solid var(--accent-orange);">
+        <h3 class="mb-4 text-center">Enroll Now</h3>
+        <form>
+          <div class="form-group">
+            <label class="form-label">Full Name</label>
+            <input type="text" class="form-control" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Email Address</label>
+            <input type="email" class="form-control" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Phone Number</label>
+            <input type="tel" class="form-control" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Select Curriculum</label>
+            <select class="form-control" required>
+              <option value="" disabled selected>-- Choose Option --</option>
+              <option value="MPC">MPC + IIT-JEE</option>
+              <option value="BiPC">BiPC + NEET</option>
+              <option value="MEC">MEC</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Tenth Score/Grade (Expected)</label>
+            <input type="text" class="form-control" placeholder="e.g. 95% or 9.5 CGPA">
+          </div>
+          <button type="submit" class="btn btn-primary mt-2" style="width: 100%; font-size: 1.1rem; padding: 1rem;">Submit Application</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer text-center">
+    <div class="container">
+      <p>&copy; 2026 Aveline Junior College. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
